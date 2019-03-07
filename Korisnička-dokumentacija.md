@@ -25,7 +25,7 @@ Kako bi ste se prijavili u aplikaciju morate unijeti svoje podatke za prijavu ko
     •	Ako su Vaši podaci za prijavu točni pritiskom na gumb „Prijava“ otvorit će se prozor Glavni izbornik gdje možete 
         nastaviti s glasanjem.
 
-![Glasac login](https://github.com/marzekan/AVA/tree/master/images/Korisnicka%20dokumentacija/Login.PNG)
+![Glasac login](https://github.com/marzekan/AVA/blob/master/images/Korisnicka%20dokumentacija/Login.PNG)
 
 
 ### Administrator
