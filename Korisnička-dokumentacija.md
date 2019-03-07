@@ -40,7 +40,7 @@ Kako bi ste se prijavili u aplikaciju morate unijeti svoje podatke za prijavu ko
 
     •	Ako su Vaši podaci za prijavu točni pritiskom na gumb „Prijava“ otvoriti će se Glavni izbornik.
 
-![Admin login](https://github.com/marzekan/AVA/tree/master/images/Korisnicka%20dokumentacija/LoginAdmin.PNG)
+![Admin login](https://github.com/marzekan/AVA/blob/master/images/Korisnicka%20dokumentacija/LoginAdmin.PNG)
 
 ## Glavni izbornik (Glasački)
 
@@ -52,7 +52,7 @@ Trenutačno se nalazite na prozoru „Glavni izbornik“. Ovdje možete nastavit
 
 3.	Ukoliko se želite odjaviti iz aplikacije, pritisnite na gumb „Odjava“ u lijevom donjem kutu prozora.
 
-![Glavni izbornik glasački](https://github.com/marzekan/AVA/tree/master/images/Korisnicka%20dokumentacija/GlavniIzbornikGlasacki.PNG)
+![Glavni izbornik glasački](https://github.com/marzekan/AVA/blob/master/images/Korisnicka%20dokumentacija/GlavniIzbornikGlasacki.PNG)
 
 ## Glavni izbornik (Administrator)
 
@@ -60,7 +60,7 @@ Trenutačno se nalazite na prozoru „Glavni izbornik“. Ovdje možete obaviti 
 
 Pri vrhu prozora nalazi se popis svih glasanja za koje ste Vi administrator. Glasanja možete pretraživati upisivanjem ključnih riječi u Search Bar. Ključne riječi mogu biti naziv, vrijeme početka, vrijeme završetka , datum ili identifikacijski broj glasanja koje pretražujete. 
 
-![Popis glasanja](https://github.com/marzekan/AVA/tree/master/images/Korisnicka%20dokumentacija/GlavniIzbAdminGlasanja.PNG) ![Search glasanja](https://github.com/marzekan/AVA/tree/master/images/Korisnicka%20dokumentacija/GlavniIzbAdminGlasanja_Search.PNG)
+![Popis glasanja](https://github.com/marzekan/AVA/blob/master/images/Korisnicka%20dokumentacija/GlavniIzbAdminGlasanja.PNG) ![Search glasanja](https://github.com/marzekan/AVA/blob/master/images/Korisnicka%20dokumentacija/GlavniIzbAdminGlasanja_Search.PNG)
 
 Duplim klikom na neko glasanje otvorit će se prozor „Novo glasanje“ gdje možete promijeniti podatke ili obrisati odabrano glasanje.
 
@@ -68,7 +68,7 @@ Pritiskom na željeno glasanje iz popisa, pojaviti će se sve informacije o tom 
 
 a)	Desno od popisa nalazi se tablica sa svim glasačima koji imaju pravo glasati na odabranom glasanju. 
 
-![Popis glasača](https://github.com/marzekan/AVA/tree/master/images/Korisnicka%20dokumentacija/GlavniIzbAdminGlasanja_Glasaci.PNG)
+![Popis glasača](https://github.com/marzekan/AVA/blob/master/images/Korisnicka%20dokumentacija/GlavniIzbAdminGlasanja_Glasaci.PNG)
 
 •	Duplim klikom na glasača otvorit će se prozor „Glasači“ gdje možete promijeniti podatke o odabranom glasaču ili 
         obrisati odabranog glasača.
@@ -81,7 +81,7 @@ b)	Ispod popisa glasača nalazi se tablica sa popisom svih kandidata za koje se 
 c)	Ispod popisa glasanja nalazi se sekcija sa informacijama o odabranom glasanju. Ovdje možete pronaći datum, vrijeme 
         početka, vrijeme završetka, te podatke za prijavu na odabrano glasanje.
 
-![Postavke glasanja](https://github.com/marzekan/AVA/tree/master/images/Korisnicka%20dokumentacija/GlavniIzbAdminGlasanja_Postavke.PNG)
+![Postavke glasanja](https://github.com/marzekan/AVA/blob/master/images/Korisnicka%20dokumentacija/GlavniIzbAdminGlasanja_Postavke.PNG)
 
 Pritiskom na gumb „Odjava“ možete se odjaviti iz aplikacije.
 
@@ -104,7 +104,7 @@ Novo glasanje možete kreirati na sljedeći način:
 
 7.	Pritiskom na gumb „Natrag“ vraćate se na prozor Glavni izbornik.
 
-![Novo glasanje](https://github.com/marzekan/AVA/tree/master/images/Korisnicka%20dokumentacija/NovoGlasanje.PNG)
+![Novo glasanje](https://github.com/marzekan/AVA/blob/master/images/Korisnicka%20dokumentacija/NovoGlasanje.PNG)
 
 Ukoliko ste na ovaj prozor došli promijeniti podatke o postojećem glasanju možete vidjeti kako su kučice i kvačice već popunjene sa podacima o tom glasanju, kako bi ih promijenili dovoljno je izmijeniti sadržaj kućica, odznačiti postojeće ili označiti neoznačene kvačice, te stisnuti „Spremi“.
 
@@ -131,7 +131,7 @@ Novog kandidata možete kreirati na sljedeći način:
 
 Pritiskom na gumb „Obriši“ [9] možete obrisati odabranog kandidata,a  pritiskom na gumb „Izmjeni“ [10] možete izmijeniti podatke odabranog kandidata.
 
-![Kandidati](https://github.com/marzekan/AVA/tree/master/images/Korisnicka%20dokumentacija/Kandidati.PNG)
+![Kandidati](https://github.com/marzekan/AVA/blob/master/images/Korisnicka%20dokumentacija/Kandidati.PNG)
 
 Napomena:
 
@@ -161,7 +161,7 @@ Novog glasača možete kreirati na sljedeći način:
 
 Pritiskom na gumb „Obriši“ [10], možete brisati odabranog glasača, a pritiskom na gumb „Izmjeni“ [11], možete izmijeniti podatke odabranog glasača.
 
-![Glasači](https://github.com/marzekan/AVA/tree/master/images/Korisnicka%20dokumentacija/Glasaci.PNG)
+![Glasači](https://github.com/marzekan/AVA/blob/master/images/Korisnicka%20dokumentacija/Glasaci.PNG)
 
 Napomena:
 
