@@ -1,13 +1,13 @@
 ##  1. Sadržaj  
-[1. Sadržaj](https://github.com/foivz/r18007/wiki/Tehni%C4%8Dka-dokumentacija#1-sadr%C5%BEaj)  
-[2. Uvod](https://github.com/foivz/r18007/wiki/Tehni%C4%8Dka-dokumentacija#2-uvod)  
-[3. Arhitektura sustava ](https://github.com/foivz/r18007/wiki/Tehni%C4%8Dka-dokumentacija#3-arhitektura-sustava)  
-[3.1 Aplikacija](https://github.com/foivz/r18007/wiki/Tehni%C4%8Dka-dokumentacija#31-aplikacija)  
-[3.2 Rad s podacima (Baza podataka)](https://github.com/foivz/r18007/wiki/Tehni%C4%8Dka-dokumentacija#32-rad-s-podacima-baza-podataka)  
-[3.3 Logika odabira pobjednika](https://github.com/foivz/r18007/wiki/Tehni%C4%8Dka-dokumentacija#33-logika-odabira-pobjednika)  
-[3.4 Google Analytics API](https://github.com/foivz/r18007/wiki/Tehni%C4%8Dka-dokumentacija#34-google-analytics-api)  
-[4. Use Case specifikacija](https://github.com/foivz/r18007/wiki/Tehni%C4%8Dka-dokumentacija#4-use-case-specifikacija)  
-[5. Korišteni alati](https://github.com/foivz/r18007/wiki/Tehni%C4%8Dka-dokumentacija#5-kori%C5%A1teni-alati)
+[1. Sadržaj](https://github.com/marzekan/AVA/wiki/Tehnička-dokumentacija#1-sadržaj)  
+[2. Uvod](https://github.com/marzekan/AVA/wiki/Tehnička-dokumentacija#2-uvod)  
+[3. Arhitektura sustava ](https://github.com/marzekan/AVA/wiki/Tehnička-dokumentacija#3-arhitektura-sustava)  
+[3.1 Aplikacija](https://github.com/marzekan/AVA/wiki/Tehnička-dokumentacija#31-aplikacija)  
+[3.2 Rad s podacima (Baza podataka)](https://github.com/marzekan/AVA/wiki/Tehnička-dokumentacija#32-rad-s-podacima-baza-podataka)  
+[3.3 Logika odabira pobjednika](https://github.com/marzekan/AVA/wiki/Tehnička-dokumentacija#32-rad-s-podacima-baza-podataka)  
+[3.4 Google Analytics API](https://github.com/marzekan/AVA/wiki/Tehnička-dokumentacija#34-google-analytics-api)  
+[4. Use Case specifikacija](https://github.com/marzekan/AVA/wiki/Tehnička-dokumentacija#4-use-case-specifikacija)  
+[5. Korišteni alati](https://github.com/marzekan/AVA/wiki/Tehnička-dokumentacija#5-korišteni-alati)
 ## 2. Uvod  
 Ovaj dokument opisuje arhitekturu i dizajn sustava APAG (Aplikacija za Alternativno Glasanje) koju razvija Tim<AVA> za GONG (http://www.gong.hr/hr/). Svrha detaljnog opisa sustava je približiti unutarnju logiku i rad komponenti svim bitnim sudionicima koji će u nekom trenutku sudjelovati u održavanju, donošenju odluka, daljnjem razvoju ili samom korištenju aplikacije. APAG sustav je osmišljen kao potpora procesu glasanja, kako formalnih tako i neformalnih. Ovaj dokument će detaljno prikazati i objasniti sve bitne komponente, njihove uloge i plan implementacije APAG sustava, koji je detaljno opisan i objašnjen u [Projektnoj dokumentaciji](https://github.com/marzekan/AVA/wiki/Projektna-dokumentacija#2-specifikacija-korisniČkih-zahtjeva).  
 
