@@ -1,17 +1,17 @@
 ## 1. Sadržaj  
 
 [1. Sadržaj](#1.-sadržaj)  
-[2. Specifikacija korisničkih zahtjeva](https://github.com/foivz/r18007/wiki/Projektna-dokumentacija#specifikacija-korisni%C4%8Ckih-zahtjeva)  
-[2.1 Osnovne funkcionalnosti aplikacije za administratora](https://github.com/foivz/r18007/wiki/Projektna-dokumentacija#21-osnovne-funkcionalnosti-aplikacije-za-administratora)  
-[2.2 Osnovne funkcionalnosti aplikacije za glasača](https://github.com/foivz/r18007/wiki/Projektna-dokumentacija#22-osnovne-funkcionalnosti-aplikacije-za-glasa%C4%8Da)  
-[3. Definiranje projektnog tima](https://github.com/foivz/r18007/wiki/Projektna-dokumentacija#3-definiranje-projektnog-tima)  
-[3.1 Član_tima1](https://github.com/foivz/r18007/wiki/Projektna-dokumentacija#31-filip-%C5%A0kledar)  
-[3.2 Član_tima2](https://github.com/foivz/r18007/wiki/Projektna-dokumentacija#32-marko-zekan)  
-[3.3 Član_tima3](https://github.com/foivz/r18007/wiki/Projektna-dokumentacija#33-benjamin-%C5%BDitnjak)  
-[4. Ciljani korisnici](https://github.com/foivz/r18007/wiki/Projektna-dokumentacija#4-ciljani-korisnici)  
-[5. Odabir tehnologije i metodike razvoja](https://github.com/foivz/r18007/wiki/Projektna-dokumentacija#5-odabir-tehnologije-i-metodike-razvoja)  
-[5.1 SRS Minimalni tehnički zahtjevi](https://github.com/foivz/r18007/wiki/Projektna-dokumentacija#51-srs-minimalni-tehni%C4%8Dki-zahtjevi-)  
-[6. Proračun i budžet projekta](https://github.com/foivz/r18007/wiki/Projektna-dokumentacija#6-prora%C4%8Cun-i-bud%C5%BDet-projekta)
+[2. Specifikacija korisničkih zahtjeva](https://github.com/marzekan/AVA/wiki/Projektna-dokumentacija#2-specifikacija-korisniČkih-zahtjeva)  
+[2.1 Osnovne funkcionalnosti aplikacije za administratora](https://github.com/marzekan/AVA/wiki/Projektna-dokumentacija#21-osnovne-funkcionalnosti-aplikacije-za-administratora)  
+[2.2 Osnovne funkcionalnosti aplikacije za glasača](https://github.com/marzekan/AVA/wiki/Projektna-dokumentacija#22-osnovne-funkcionalnosti-aplikacije-za-glasača)  
+[3. Definiranje projektnog tima](https://github.com/marzekan/AVA/wiki/Projektna-dokumentacija#3-definiranje-projektnog-tima)  
+[3.1 Član_tima1](https://github.com/marzekan/AVA/wiki/Projektna-dokumentacija#31-Član_tima1)  
+[3.2 Član_tima2](https://github.com/marzekan/AVA/wiki/Projektna-dokumentacija#32-Član_tima2)  
+[3.3 Član_tima3](https://github.com/marzekan/AVA/wiki/Projektna-dokumentacija#33-Član_tima3)  
+[4. Ciljani korisnici](https://github.com/marzekan/AVA/wiki/Projektna-dokumentacija#4-ciljani-korisnici)  
+[5. Odabir tehnologije i metodike razvoja](https://github.com/marzekan/AVA/wiki/Projektna-dokumentacija#5-odabir-tehnologije-i-metodike-razvoja)  
+[5.1 SRS Minimalni tehnički zahtjevi](https://github.com/marzekan/AVA/wiki/Projektna-dokumentacija#51-srs-minimalni-tehnički-zahtjevi-)  
+[6. Proračun i budžet projekta](https://github.com/marzekan/AVA/wiki/Projektna-dokumentacija#6-proraČun-i-budŽet-projekta)
 
 ## 2. SPECIFIKACIJA KORISNIČKIH ZAHTJEVA
 Potrebno je razviti aplikaciju koja će omogućiti alternativno glasanje. Ova desktop aplikacija zamišljena je tako da omogućuje glasaču glasanje o raznim događajima. Kada čuju riječ glasanje većina ljudi pomisli na parlamentarne izbore ili nešto u političkoj sferi. APAG nije aplikacija samo za takvo glasanje. Aplikacija ima dvije vrste korisnika, a to su administrator i glasač. Prije nego što se glasač može prijaviti u aplikaciju, administrator ga treba dodati u bazu podataka i dodijeliti mu podatke za prijavu. Podaci za prijavu ovisi o tipu glasanja, te ih podešava sam administrator kojemu je ta funkcija dodijeljena. Administrator također dodaje kandidate/opcije za koje će glasanje biti omogućeno, vrijeme trajanja glasanja, datum glasanja. Kada  administrator završi sa dodavanjem opcija, postavki i glasača, glasač se može prijaviti u aplikaciju. Kako što možemo vidjeti na Skica 1. 
